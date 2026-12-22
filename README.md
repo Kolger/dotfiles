@@ -1,5 +1,13 @@
 # Dotfiles
 
+## Skills
+
+Symlink all skills from `.agents/skills/` into `~/.agents/skills/` (and `~/.claude/skills/` if `~/.claude` exists):
+
+```sh
+./install-skills.sh
+```
+
 ## Pi
 
 - Extensions and themes only: `pi install git:github.com/OWNER/dotfiles`.
