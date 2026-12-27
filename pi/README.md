@@ -12,7 +12,7 @@ Replace `OWNER` with the repository owner's GitHub username. Pi installs the pac
 
 ## Full profile
 
-Requires Bash, npm, Pi (tested with **1.6.0**), and a Node.js version supported by Cursor SDK (`>=24.22.3 <25` or `>=26.13.1`). Close Pi, clone this repository, and run these commands from its root:
+Requires Bash, Node.js, npm, and Pi (tested with **1.6.0**). Close Pi, clone this repository, and run these commands from its root:
 
 ```bash
 ./pi/install.sh
