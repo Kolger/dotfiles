@@ -2,7 +2,7 @@
 
 ## Skills
 
-Symlink all skills from `.agents/skills/` into `~/.agents/skills/` (and `~/.claude/skills/` if `~/.claude` exists):
+Symlink all skills from `.agents/skills/` into `~/.agents/skills/` (and `~/.claude/skills/` if `~/.claude` exists, `~/.gemini/config/skills/` if `~/.gemini` exists):
 
 ```sh
 ./install-skills.sh

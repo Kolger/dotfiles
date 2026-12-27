@@ -11,6 +11,7 @@ fi
 
 agents_dir=${AGENTS_SKILLS_DIR:-"$HOME/.agents/skills"}
 claude_dir=${CLAUDE_SKILLS_DIR:-"$HOME/.claude/skills"}
+gemini_dir=${GEMINI_SKILLS_DIR:-"$HOME/.gemini/config/skills"}
 
 shopt -s nullglob
 
@@ -61,4 +62,10 @@ if [[ -n "${CLAUDE_SKILLS_DIR:-}" || -d "$HOME/.claude" ]]; then
   link_into "$claude_dir"
 else
   printf 'skip (~/.claude not found): %s\n' "$claude_dir"
+fi
+
+if [[ -n "${GEMINI_SKILLS_DIR:-}" || -d "$HOME/.gemini" ]]; then
+  link_into "$gemini_dir"
+else
+  printf 'skip (~/.gemini not found): %s\n' "$gemini_dir"
 fi
