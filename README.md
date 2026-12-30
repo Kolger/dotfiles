@@ -14,3 +14,11 @@ Symlink all skills from `.agents/skills/` into `~/.agents/skills/` (and `~/.clau
 - Full profile: clone this repository and run `./pi/install.sh`.
 
 See the [installation guide](pi/README.md) for requirements and updates.
+
+## Orca
+
+Install the Rex · Merino theme plugin (dark/light UI + terminal palettes):
+
+```sh
+orca plugin install ~/code/dotfiles/orca/plugins/rex-merino-theme
+```

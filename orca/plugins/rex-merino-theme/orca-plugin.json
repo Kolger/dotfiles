@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 2,
+  "id": "rex-merino-theme",
+  "name": "Rex · Merino",
+  "version": "1.0.1",
+  "description": "Port of the Rex · Merino theme from T3 Code (dark and light UI + terminal palettes).",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "rex-merino-dark",
+        "title": "Rex · Merino Dark",
+        "path": "themes/dark.json"
+      },
+      {
+        "id": "rex-merino-light",
+        "title": "Rex · Merino Light",
+        "path": "themes/light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "rex-merino-terminal-dark",
+        "title": "Rex · Merino Dark",
+        "path": "terminal/dark.json"
+      },
+      {
+        "id": "rex-merino-terminal-light",
+        "title": "Rex · Merino Light",
+        "path": "terminal/light.json"
+      }
+    ]
+  }
+}
